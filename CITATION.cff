@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit it as below."
+title: "LLM API prices: llmcost.tech"
+type: dataset
+license: CC-BY-4.0
+url: "https://llmcost.tech/pricing-data"
+repository-code: "https://llmcost.tech"
+authors:
+  - name: "LLM Cost team"
+    email: "hello@llmcost.tech"
